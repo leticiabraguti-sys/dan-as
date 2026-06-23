@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uma Viagem pelas Danças do Mundo! 🌍✨</title>
+  <!-- Tailwind CSS para Estilização Lúdica -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Fonte do Google para deixar o visual mais divertido -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Fredoka', sans-serif;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-amber-50 text-gray-800 selection:bg-yellow-200">
+
+  <!-- MENU DE NAVEGAÇÃO FIXO -->
+  <nav class="sticky top-0 z-50 bg-white border-b-4 border-yellow-400 shadow-md">
+    <div class="max-w-7xl mx-auto px-4 py-2 flex flex-col md:flex-row items-center justify-between gap-2">
+      <!-- Logotipo e Título -->
+      <a href="#inicio" class="flex items-center gap-2 cursor-pointer transition-transform active:scale-95">
+        <span class="text-3xl">🌍</span>
+        <span class="font-black text-xl md:text-2xl tracking-tight text-amber-600 bg-yellow-100 px-3 py-1 rounded-full border-2 border-yellow-300">
+          Danças do Mundo!
+        </span>
+      </a>
+
+      <!-- Atalhos rápidos para cada seção -->
+      <div class="flex flex-wrap justify-center gap-1 md:gap-2">
+        <a href="#inicio" id="nav-inicio" class="nav-btn px-3 py-1.5 rounded-full text-xs md:text-sm font-bold bg-yellow-400 text-yellow-950 shadow">
+          🏠 Início
+        </a>
+        <a href="#norteAmerica" id="nav-norteAmerica" class="nav-btn px-3 py-1.5 rounded-full text-xs md:text-sm font-bold text-indigo-800 hover:bg-indigo-100 transition-all">
+          🇺🇸 América do N.
+        </a>
+        <a href="#sulAmerica" id="nav-sulAmerica" class="nav-btn px-3 py-1.5 rounded-full text-xs md:text-sm font-bold text-red-800 hover:bg-red-100 transition-all">
+          🇧🇷 América do S.
+        </a>
+        <a href="#africa" id="nav-africa" class="nav-btn px-3 py-1.5 rounded-full text-xs md:text-sm font-bold text-emerald-800 hover:bg-emerald-100 transition-all">
+          🇿🇦 África
+        </a>
+        <a href="#europa" id="nav-europa" class="nav-btn px-3 py-1.5 rounded-full text-xs md:text-sm font-bold text-rose-800 hover:bg-rose-100 transition-all">
+          🇪🇺 Europa
+        </a>
+        <a href="#asia" id="nav-asia" class="nav-btn px-3 py-1.5 rounded-full text-xs md:text-sm font-bold text-red-800 hover:bg-red-100 transition-all">
+          🇨🇳 Ásia
+        </a>
+        <a href="#oceania" id="nav-oceania" class="nav-btn px-3 py-1.5 rounded-full text-xs md:text-sm font-bold text-slate-800 hover:bg-slate-200 transition-all">
+          🇳🇿 Oceania
+        </a>
+        <a href="#quiz" id="nav-quiz" class="px-3 py-1.5 rounded-full text-xs md:text-sm font-bold bg-purple-500 text-white hover:bg-purple-600 transition-all">
+          🎮 Quiz Divertido
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- SEÇÃO INICIAL / HERO -->
+  <header id="inicio" class="relative overflow-hidden bg-gradient-to-b from-yellow-300 via-amber-200 to-amber-50 pt-10 pb-16 px-4">
+    <!-- Elementos decorativos animados de fundo -->
+    <div class="absolute top-10 left-10 text-6xl animate-bounce hidden md:block">💃</div>
+    <div class="absolute top-16 right-12 text-6xl animate-pulse hidden md:block">🕺</div>
+    <div class="absolute bottom-10 left-1/4 text-5xl hidden md:block">🥁</div>
+    <div class="absolute bottom-8 right-1/4 text-5xl hidden md:block">🎷</div>
+
+    <div class="max-w-4xl mx-auto text-center relative z-10">
+      <span class="bg-white text-amber-700 font-extrabold text-xs md:text-sm uppercase tracking-widest px-4 py-2 rounded-full border-2 border-amber-300 shadow-sm inline-block mb-4">
+        🚀 Viagem Cultural Interativa
+      </span>
+      <h1 class="text-4xl md:text-6xl font-black tracking-tight text-amber-950 mb-4 drop-shadow-sm">
+        Uma Viagem pelas <br />
+        <span class="text-red-500 underline decoration-yellow-400 decoration-wavy">Danças do Mundo!</span> 🕺✨
+      </h1>
+      <p class="text-lg md:text-2xl font-bold text-amber-900 max-w-2xl mx-auto mb-6 leading-relaxed">
+        A dança é a linguagem do coração de cada povo! Ela expressa felicidade, conta histórias incríveis e une as pessoas.
+      </p>
+      <p class="text-base md:text-lg text-gray-700 font-medium max-w-3xl mx-auto bg-white p-5 rounded-2xl border-b-4 border-r-4 border-yellow-500 shadow-lg">
+        Embarque com a gente nesta aventura cheia de ritmo para conhecer como diferentes culturas ao redor do planeta se expressam, celebram e mantêm vivas suas tradições através de passos cheios de história e de cor!
+      </p>
+    </div>
+  </header>
+
+  <!-- MAPA INTERATIVO DOS CONTINENTES (Cards Clicáveis) -->
+  <section class="max-w-7xl mx-auto px-4 py-12">
+    <div class="text-center mb-10">
+      <h2 class="text-3xl md:text-4xl font-black text-amber-900 mb-2">Para onde vamos agora? 🗺️</h2>
+      <p class="text-base md:text-lg text-amber-800 font-bold">Clique em um continente para descobrir seu ritmo especial!</p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      
+      <!-- Card: Swing -->
+      <a href="#norteAmerica" class="group relative bg-white rounded-3xl p-6 border-b-8 border-r-8 border-gray-900 hover:border-blue-400 transform hover:-translate-y-2 transition-all duration-300 overflow-hidden shadow-md">
+        <div class="absolute top-0 left-0 right-0 h-4 bg-gradient-to-r from-blue-400 to-indigo-500"></div>
+        <div class="flex items-center justify-between mb-4 mt-2">
+          <span class="text-xs font-black uppercase text-gray-500 tracking-wider">América do Norte</span>
+          <span class="px-2.5 py-1 rounded-full text-xs font-extrabold bg-indigo-100 text-indigo-800">Estados Unidos 🇺🇸</span>
+        </div>
+        <div class="flex items-center gap-4 mb-4">
+          <div class="transform group-hover:scale-110 transition-transform duration-300">
+            <svg class="w-16 h-16" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="32" r="30" fill="#E0E7FF" />
+              <path d="M24 40V24L44 20V36M24 28L44 24" stroke="#4F46E5" strokeWidth="4" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="20" cy="40" r="4" fill="#4F46E5" />
+              <circle cx="40" cy="36" r="4" fill="#4F46E5" />
+              <path d="M12 18L14 20M14 18L12 20M48 12L50 14M50 12L48 14" stroke="#6366F1" strokeWidth="2" stroke-linecap="round" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-2xl font-black text-gray-800 tracking-tight">Swing</h3>
+            <p class="text-sm font-semibold text-gray-500">Ritmo contagiante!</p>
+          </div>
+        </div>
+        <p class="text-gray-600 font-medium text-sm line-clamp-3 mb-4">
+          O Swing é uma dança superanimada que nasceu junto com a música Jazz! Ela é cheia de energia, saltos e movimentos improvisados...
+        </p>
+        <div class="flex items-center justify-between font-bold text-sm text-blue-600 group-hover:text-indigo-600 transition-colors">
+          <span>Quero dançar! 💃</span>
+          <span class="text-lg">➔</span>
+        </div>
+      </a>
+
+      <!-- Card: Frevo -->
+      <a href="#sulAmerica" class="group relative bg-white rounded-3xl p-6 border-b-8 border-r-8 border-gray-900 hover:border-yellow-400 transform hover:-translate-y-2 transition-all duration-300 overflow-hidden shadow-md">
+        <div class="absolute top-0 left-0 right-0 h-4 bg-gradient-to-r from-yellow-400 to-red-500"></div>
+        <div class="flex items-center justify-between mb-4 mt-2">
+          <span class="text-xs font-black uppercase text-gray-500 tracking-wider">América do Sul</span>
+          <span class="px-2.5 py-1 rounded-full text-xs font-extrabold bg-red-100 text-red-800">Brasil 🇧🇷</span>
+        </div>
+        <div class="flex items-center gap-4 mb-4">
+          <div class="transform group-hover:scale-110 transition-transform duration-300">
+            <svg class="w-16 h-16" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="32" r="30" fill="#FEF3C7" />
+              <path d="M32 14C42 14 48 24 48 32H16C16 24 22 14 32 14Z" fill="#EF4444" />
+              <path d="M32 14C36 14 40 24 40 32H24C24 24 28 14 32 14Z" fill="#FBBF24" />
+              <path d="M32 14V32" stroke="#10B981" strokeWidth="3" />
+              <path d="M32 32V46C32 48 30 50 28 50" stroke="#4B5563" strokeWidth="3" stroke-linecap="round" fill="none" />
+            </svg>
+          </div>
+          <div>
+            <h3 className="text-2xl font-black text-gray-800 tracking-tight">Frevo</h3>
+            <p className="text-sm font-semibold text-gray-500">Muito rápido e colorido!</p>
+          </div>
+        </div>
+        <p className="text-gray-600 font-medium text-sm line-clamp-3 mb-4">
+          O Frevo é uma dança brasileira contagiante típica do estado de Pernambuco! Ela é extremamente rápida, cheia de saltos, malabarismos e passos acrobáticos.
+        </p>
+        <div className="flex items-center justify-between font-bold text-sm text-yellow-600 group-hover:text-amber-600 transition-colors">
+          <span>Quero dançar! 💃</span>
+          <span class="text-lg">➔</span>
+        </div>
+      </a>
+
+      <!-- Card: Gumboot Dance -->
+      <a href="#africa" class="group relative bg-white rounded-3xl p-6 border-b-8 border-r-8 border-gray-900 hover:border-green-400 transform hover:-translate-y-2 transition-all duration-300 overflow-hidden shadow-md">
+        <div class="absolute top-0 left-0 right-0 h-4 bg-gradient-to-r from-green-400 to-emerald-600"></div>
+        <div class="flex items-center justify-between mb-4 mt-2">
+          <span class="text-xs font-black uppercase text-gray-500 tracking-wider">África</span>
+          <span class="px-2.5 py-1 rounded-full text-xs font-extrabold bg-emerald-100 text-emerald-800">África do Sul 🇿🇦</span>
+        </div>
+        <div class="flex items-center gap-4 mb-4">
+          <div class="transform group-hover:scale-110 transition-transform duration-300">
+            <svg class="w-16 h-16" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="32" r="30" fill="#D1FAE5" />
+              <path d="M22 20H28V38L34 44H20V38L22 20Z" fill="#10B981" stroke="#047857" strokeWidth="2" />
+              <path d="M36 20H42V38L48 44H34V38L36 20Z" fill="#10B981" stroke="#047857" strokeWidth="2" />
+              <path d="M14 42C12 40 10 42 10 44C10 46 12 48 14 46" stroke="#059669" strokeWidth="2" stroke-linecap="round" />
+              <path d="M50 42C52 40 54 42 54 44C54 46 52 48 50 46" stroke="#059669" strokeWidth="2" stroke-linecap="round" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-2xl font-black text-gray-800 tracking-tight">Gumboot</h3>
+            <p class="text-sm font-semibold text-gray-500">Ritmo nas botas!</p>
+          </div>
+        </div>
+        <p class="text-gray-600 font-medium text-sm line-clamp-3 mb-4">
+          A Gumboot Dance (Dança das Botas de Borracha) é uma dança emocionante criada na África do Sul com batidas incríveis e canto em coro.
+        </p>
+        <div class="flex items-center justify-between font-bold text-sm text-green-600 group-hover:text-emerald-600 transition-colors">
+          <span>Quero dançar! 💃</span>
+          <span class="text-lg">➔</span>
+        </div>
+      </a>
+
+      <!-- Card: Ballet -->
+      <a href="#europa" class="group relative bg-white rounded-3xl p-6 border-b-8 border-r-8 border-gray-900 hover:border-pink-300 transform hover:-translate-y-2 transition-all duration-300 overflow-hidden shadow-md">
+        <div class="absolute top-0 left-0 right-0 h-4 bg-gradient-to-r from-pink-400 to-rose-500"></div>
+        <div class="flex items-center justify-between mb-4 mt-2">
+          <span class="text-xs font-black uppercase text-gray-500 tracking-wider">Europa</span>
+          <span class="px-2.5 py-1 rounded-full text-xs font-extrabold bg-rose-100 text-rose-800">França / Itália 🇫🇷 🇮🇹</span>
+        </div>
+        <div class="flex items-center gap-4 mb-4">
+          <div class="transform group-hover:scale-110 transition-transform duration-300">
+            <svg class="w-16 h-16" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="32" r="30" fill="#FFE4E6" />
+              <path d="M24 44C24 48 28 50 30 50C32 50 34 46 34 40C34 34 24 38 24 44Z" fill="#F43F5E" stroke="#BE123C" strokeWidth="2" />
+              <path d="M40 44C40 48 36 50 34 50C32 50 30 46 30 40C30 34 40 38 40 44Z" fill="#F43F5E" stroke="#BE123C" strokeWidth="2" />
+              <path d="M26 32L34 44M38 32L30 44" stroke="#FB7185" strokeWidth="2" stroke-linecap="round" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-2xl font-black text-gray-800 tracking-tight">Ballet</h3>
+            <p class="text-sm font-semibold text-gray-500">Elegante e clássico!</p>
+          </div>
+        </div>
+        <p class="text-gray-600 font-medium text-sm line-clamp-3 mb-4">
+          O Ballet é uma dança clássica super elegante e cheia de magia que se desenvolveu nas grandes cortes da Europa, contando histórias incríveis.
+        </p>
+        <div class="flex items-center justify-between font-bold text-sm text-pink-600 group-hover:text-rose-600 transition-colors">
+          <span>Quero dançar! 💃</span>
+          <span class="text-lg">➔</span>
+        </div>
+      </a>
+
+      <!-- Card: Dança do Leão -->
+      <a href="#asia" class="group relative bg-white rounded-3xl p-6 border-b-8 border-r-8 border-gray-900 hover:border-red-400 transform hover:-translate-y-2 transition-all duration-300 overflow-hidden shadow-md">
+        <div class="absolute top-0 left-0 right-0 h-4 bg-gradient-to-r from-red-500 to-amber-500"></div>
+        <div class="flex items-center justify-between mb-4 mt-2">
+          <span class="text-xs font-black uppercase text-gray-500 tracking-wider">Ásia</span>
+          <span class="px-2.5 py-1 rounded-full text-xs font-extrabold bg-red-100 text-red-800">China 🇨🇳</span>
+        </div>
+        <div class="flex items-center gap-4 mb-4">
+          <div class="transform group-hover:scale-110 transition-transform duration-300">
+            <svg class="w-16 h-16" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="32" r="30" fill="#FEE2E2" />
+              <rect x="20" y="24" width="24" height="24" rx="6" fill="#EF4444" />
+              <circle cx="26" cy="32" r="3" fill="#FBBF24" />
+              <circle cx="38" cy="32" r="3" fill="#FBBF24" />
+              <path d="M26 32H38" stroke="#1F2937" strokeWidth="2" />
+              <path d="M32 20V24" stroke="#FBBF24" strokeWidth="3" stroke-linecap="round" />
+              <path d="M28 40C28 42 36 42 36 40" fill="#FBBF24" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-2xl font-black text-gray-800 tracking-tight">Dança do Leão</h3>
+            <p class="text-sm font-semibold text-gray-500">Sorte e Prosperidade!</p>
+          </div>
+        </div>
+        <p class="text-gray-600 font-medium text-sm line-clamp-3 mb-4">
+          A Dança do Leão é uma das tradições mais fantásticas da China! Nela, dois artistas entram dentro de uma fantasia gigante e decorada de leão mítico.
+        </p>
+        <div class="flex items-center justify-between font-bold text-sm text-red-600 group-hover:text-amber-600 transition-colors">
+          <span>Quero dançar! 💃</span>
+          <span class="text-lg">➔</span>
+        </div>
+      </a>
+
+      <!-- Card: Haka -->
+      <a href="#oceania" class="group relative bg-white rounded-3xl p-6 border-b-8 border-r-8 border-gray-900 hover:border-slate-500 transform hover:-translate-y-2 transition-all duration-300 overflow-hidden shadow-md">
+        <div class="absolute top-0 left-0 right-0 h-4 bg-gradient-to-r from-slate-600 to-slate-900"></div>
+        <div class="flex items-center justify-between mb-4 mt-2">
+          <span class="text-xs font-black uppercase text-gray-500 tracking-wider">Oceania</span>
+          <span class="px-2.5 py-1 rounded-full text-xs font-extrabold bg-slate-200 text-slate-800">Nova Zelândia 🇳🇿</span>
+        </div>
+        <div class="flex items-center gap-4 mb-4">
+          <div class="transform group-hover:scale-110 transition-transform duration-300">
+            <svg class="w-16 h-16" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="32" r="30" fill="#F1F5F9" />
+              <path d="M20 22C24 22 28 26 32 32C36 26 40 22 44 22" stroke="#475569" strokeWidth="3" stroke-linecap="round" />
+              <path d="M20 42C24 42 28 38 32 32C36 38 40 42 44 42" stroke="#475569" strokeWidth="3" stroke-linecap="round" />
+              <circle cx="32" cy="32" r="4" fill="#334155" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-2xl font-black text-gray-800 tracking-tight">Haka</h3>
+            <p class="text-sm font-semibold text-gray-500">Força e Respeito!</p>
+          </div>
+        </div>
+        <p class="text-gray-600 font-medium text-sm line-clamp-3 mb-4">
+          A Haka é uma dança ancestral muito marcante e cheia de respeito, vinda do povo Maori da Nova Zelândia, com expressões e cantos fortes.
+        </p>
+        <div class="flex items-center justify-between font-bold text-sm text-slate-600 group-hover:text-slate-800 transition-colors">
+          <span>Quero dançar! 💃</span>
+          <span class="text-lg">➔</span>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- SEÇÕES DETALHADAS DE CADA CONTINENTE -->
+  <main class="max-w-7xl mx-auto px-4 py-8 space-y-24">
+    
+    <!-- América do Norte (Swing) -->
+    <section id="norteAmerica" class="scroll-mt-24 p-6 md:p-10 rounded-3xl border-4 border-blue-400 bg-blue-50 shadow-xl relative overflow-hidden">
+      <div class="flex flex-wrap items-center justify-between gap-4 border-b-2 border-dashed border-gray-300 pb-6 mb-8">
+        <div class="flex items-center gap-4">
+          <div class="bg-white p-3 rounded-2xl shadow border-2 border-gray-100">
+            <svg class="w-16 h-16" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="32" r="30" fill="#E0E7FF" />
+              <path d="M24 40V24L44 20V36M24 28L44 24" stroke="#4F46E5" strokeWidth="4" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="20" cy="40" r="4" fill="#4F46E5" />
+              <circle cx="40" cy="36" r="4" fill="#4F46E5" />
+              <path d="M12 18L14 20M14 18L12 20M48 12L50 14M50 12L48 14" stroke="#6366F1" strokeWidth="2" stroke-linecap="round" />
+            </svg>
+          </div>
+          <div>
+            <span class="text-xs md:text-sm font-black uppercase tracking-widest text-gray-500">América do Norte</span>
+            <h2 class="text-3xl md:text-4xl font-black text-gray-950">Swing ✨</h2>
+          </div>
+        </div>
+        <div class="px-4 py-2 rounded-full text-sm font-black border-2 border-blue-400 bg-white text-indigo-700 shadow-sm">
+          Origem: Estados Unidos 🇺🇸
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        <div class="lg:col-span-7 flex flex-col justify-between space-y-6">
+          <div>
+            <h3 class="text-xl font-extrabold text-indigo-700 mb-3">O que é esta dança maravilhosa?</h3>
+            <p class="text-gray-700 font-medium text-base md:text-lg leading-relaxed bg-white p-5 rounded-2xl shadow-sm border border-gray-100">
+              O Swing é uma dança superanimada que nasceu junto com a música Jazz! Ela é cheia de energia, saltos e movimentos improvisados onde os dançarinos parecem flutuar e girar no ar acompanhando o ritmo acelerado da bateria e dos instrumentos de sopro.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-5 border-l-8 border-yellow-400 shadow-md">
+            <h4 class="text-lg font-black text-amber-950 flex items-center gap-2 mb-3">💡 Curiosidades Incríveis!</h4>
+            <ul class="space-y-2.5">
+              <li class="flex items-start gap-2.5 text-sm md:text-base font-semibold text-gray-700">
+                <span class="text-yellow-500 mt-0.5">⭐</span>
+                <span>Surgiu nas comunidades afro-americanas de Nova York no final da década de 1920.</span>
+              </li>
+              <li class="flex items-start gap-2.5 text-sm md:text-base font-semibold text-gray-700">
+                <span class="text-yellow-500 mt-0.5">⭐</span>
+                <span>O estilo mais famoso de Swing se chama Lindy Hop, batizado em homenagem a um voo histórico de avião!</span>
+              </li>
+              <li class="flex items-start gap-2.5 text-sm md:text-base font-semibold text-gray-700">
+                <span class="text-yellow-500 mt-0.5">⭐</span>
+                <span>Era dançado em salões gigantescos chamados 'ballrooms', onde centenas de pessoas se reuniam para competir amigavelmente.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="bg-yellow-100 border-2 border-yellow-300 rounded-2xl p-4 text-xs md:text-sm font-black text-amber-950 flex items-center gap-3">
+            <span class="text-3xl animate-bounce">🤓</span>
+            <div>
+              <span class="text-yellow-800 uppercase text-[10px] tracking-wider block">Você sabia?</span>
+              Sabia que no Swing as pessoas às vezes dão piruetas aéreas por cima das costas dos parceiros? É quase um esporte olímpico de tanta energia!
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 flex flex-col justify-center">
+          <h3 class="text-xl font-extrabold text-indigo-700 mb-3 flex items-center gap-2">🎬 Veja a Dança em Ação!</h3>
+          <div class="relative pb-[56.25%] h-0 rounded-2xl overflow-hidden shadow-2xl border-4 border-white bg-black">
+           <iframe width="560" height="315" src="https://www.youtube.com/embed/FU3NMLlQxXw?si=ghBoB6rl9knRNZq7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>="absolute top-0 left-0 w-full h-full object-cover" src="videoplayback (1).mp4" controls preload="metadata"></video>
+          </div>
+          <p class="text-xs text-center font-bold text-gray-500 mt-3">
+            Assista a esta fantástica demonstração e tente imitar os passos aí na sua casa!
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- América do Sul (Frevo) -->
+    <section id="sulAmerica" class="scroll-mt-24 p-6 md:p-10 rounded-3xl border-4 border-yellow-400 bg-yellow-50 shadow-xl relative overflow-hidden">
+      <div class="flex flex-wrap items-center justify-between gap-4 border-b-2 border-dashed border-gray-300 pb-6 mb-8">
+        <div class="flex items-center gap-4">
+          <div class="bg-white p-3 rounded-2xl shadow border-2 border-gray-100">
+            <svg class="w-16 h-16" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="32" r="30" fill="#FEF3C7" />
+              <path d="M32 14C42 14 48 24 48 32H16C16 24 22 14 32 14Z" fill="#EF4444" />
+              <path d="M32 14C36 14 40 24 40 32H24C24 24 28 14 32 14Z" fill="#FBBF24" />
+              <path d="M32 14V32" stroke="#10B981" strokeWidth="3" />
+              <path d="M32 32V46C32 48 30 50 28 50" stroke="#4B5563" strokeWidth="3" stroke-linecap="round" fill="none" />
+            </svg>
+          </div>
+          <div>
+            <span class="text-xs md:text-sm font-black uppercase tracking-widest text-gray-500">América do Sul</span>
+            <h2 class="text-3xl md:text-4xl font-black text-gray-950">Frevo ✨</h2>
+          </div>
+        </div>
+        <div class="px-4 py-2 rounded-full text-sm font-black border-2 border-yellow-400 bg-white text-red-600 shadow-sm">
+          Origem: Brasil 🇧🇷
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        <div class="lg:col-span-7 flex flex-col justify-between space-y-6">
+          <div>
+            <h3 class="text-xl font-extrabold text-red-600 mb-3">O que é esta dança maravilhosa?</h3>
+            <p class="text-gray-700 font-medium text-base md:text-lg leading-relaxed bg-white p-5 rounded-2xl shadow-sm border border-gray-100">
+              O Frevo é uma dança brasileira contagiante típica do estado de Pernambuco! Ela é extremamente rápida, cheia de saltos, malabarismos e passos acrobáticos. Os dançarinos usam uma sombrinha colorida que ajuda a manter o equilíbrio enquanto fazem passos quase impossíveis!
+            </p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-5 border-l-8 border-yellow-400 shadow-md">
+            <h4 class="text-lg font-black text-amber-950 flex items-center gap-2 mb-3">💡 Curiosidades Incríveis!</h4>
+            <ul class="space-y-2.5">
+              <li class="flex items-start gap-2.5 text-sm md:text-base font-semibold text-gray-700">
+                <span class="text-yellow-500 mt-0.5">⭐</span>
+                <span>Nasceu nas ruas do Recife como uma forma de os capoeiristas defenderem as bandas de música durante o Carnaval.</span>
+              </li>
+              <li class="flex items-start gap-2.5 text-sm md:text-base font-semibold text-gray-700">
+                <span class="text-yellow-500 mt-0.5">⭐</span>
+                <span>A palavra 'Frevo' vem de 'ferver', porque a dança faz a rua toda ferver de tanta alegria e agitação!</span>
+              </li>
+              <li class="flex items-start gap-2.5 text-sm md:text-base font-semibold text-gray-700">
+                <span class="text-yellow-500 mt-0.5">⭐</span>
+                <span>O Frevo é tão importante para o mundo que foi reconhecido pela UNESCO como Patrimônio Cultural Imaterial da Humanidade.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="bg-yellow-100 border-2 border-yellow-300 rounded-2xl p-4 text-xs md:text-sm font-black text-amber-950 flex items-center gap-3">
+            <span class="text-3xl animate-bounce">🤓</span>
+            <div>
+              <span class="text-yellow-800 uppercase text-[10px] tracking-wider block">Você sabia?</span>
+              As sombrinhas do Frevo antigamente eram guarda-chuvas comuns usados para defesa pessoal, mas hoje são bem pequenininhas e hipercoloridas para pintar o céu do Carnaval!
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 flex flex-col justify-center">
+          <h3 class="text-xl font-extrabold text-red-600 mb-3 flex items-center gap-2">🎬 Veja a Dança em Ação!</h3>
+          <div class="relative pb-[56.25%] h-0 rounded-2xl overflow-hidden shadow-2xl border-4 border-white bg-black">
+           <iframe width="560" height="315" src="https://www.youtube.com/embed/6XruFqqeq9o?si=8pkNs51LJL-rHu0Y" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>="absolute top-0 left-0 w-full h-full object-cover" src="videoplayback.mp4" controls preload="metadata"></video>
+          </div>
+          <p class="text-xs text-center font-bold text-gray-500 mt-3">
+            Assista a esta fantástica demonstração e tente imitar os passos aí na sua casa!
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- África (Gumboot Dance) -->
+    <section id="africa" class="scroll-mt-24 p-6 md:p-10 rounded-3xl border-4 border-green-400 bg-green-50 shadow-xl relative overflow-hidden">
+      <div class="flex flex-wrap items-center justify-between gap-4 border-b-2 border-dashed border-gray-300 pb-6 mb-8">
+        <div class="flex items-center gap-4">
+          <div class="bg-white p-3 rounded-2xl shadow border-2 border-gray-100">
+            <svg class="w-16 h-16" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="32" r="30" fill="#D1FAE5" />
+              <path d="M22 20H28V38L34 44H20V38L22 20Z" fill="#10B981" stroke="#047857" strokeWidth="2" />
+              <path d="M36 20H42V38L48 44H34V38L36 20Z" fill="#10B981" stroke="#047857" strokeWidth="2" />
+              <path d="M14 42C12 40 10 42 10 44C10 46 12 48 14 46" stroke="#059669" strokeWidth="2" stroke-linecap="round" />
+              <path d="M50 42C52 40 54 42 54 44C54 46 52 48 50 46" stroke="#059669" strokeWidth="2" stroke-linecap="round" />
+            </svg>
+          </div>
+          <div>
+            <span class="text-xs md:text-sm font-black uppercase tracking-widest text-gray-500">África</span>
+            <h2 class="text-3xl md:text-4xl font-black text-gray-950">Gumboot Dance ✨</h2>
+          </div>
+        </div>
+        <div class="px-4 py-2 rounded-full text-sm font-black border-2 border-green-400 bg-white text-emerald-700 shadow-sm">
+          Origem: África do Sul 🇿🇦
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        <div class="lg:col-span-7 flex flex-col justify-between space-y-6">
+          <div>
+            <h3 class="text-xl font-extrabold text-emerald-700 mb-3">O que é esta dança maravilhosa?</h3>
+            <p class="text-gray-700 font-medium text-base md:text-lg leading-relaxed bg-white p-5 rounded-2xl shadow-sm border border-gray-100">
+              A Gumboot Dance (Dança das Botas de Borracha) é uma dança emocionante criada na África do Sul. Os dançarinos usam galochas pesadas e criam ritmos incríveis batendo com as mãos nas botas, batendo os pés no chão e cantando em coro.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-5 border-l-8 border-yellow-400 shadow-md">
+            <h4 class="text-lg font-black text-amber-950 flex items-center gap-2 mb-3">💡 Curiosidades Incríveis!</h4>
+            <ul class="space-y-2.5">
+              <li class="flex items-start gap-2.5 text-sm md:text-base font-semibold text-gray-700">
+                <span class="text-yellow-500 mt-0.5">⭐</span>
+                <span>Foi inventada por mineradores de carvão que trabalhavam no escuro e na umidade, e eram proibidos de conversar entre si.</span>
+              </li>
+              <li class="flex items-start gap-2.5 text-sm md:text-base font-semibold text-gray-700">
+                <span class="text-yellow-500 mt-0.5">⭐</span>
+                <span>Para se comunicar sem que os chefes percebessem, eles criaram uma linguagem em código batendo nas botas de borracha.</span>
+              </li>
+              <li class="flex items-start gap-2.5 text-sm md:text-base font-semibold text-gray-700">
+                <span class="text-yellow-500 mt-0.5">⭐</span>
+                <span>Hoje em dia, a dança é um símbolo de superação, união e muita energia artística que encanta palcos de todo o planeta.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="bg-yellow-100 border-2 border-yellow-300 rounded-2xl p-4 text-xs md:text-sm font-black text-amber-950 flex items-center gap-3">
+            <span class="text-3xl animate-bounce">🤓</span>
+            <div>
+              <span class="text-yellow-800 uppercase text-[10px] tracking-wider block">Você sabia?</span>
+              Dançar a Gumboot exige muita força física! As botas produzem um som idêntico ao de tambores gigantescos usando apenas o próprio corpo como instrumento!
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 flex flex-col justify-center">
+          <h3 class="text-xl font-extrabold text-emerald-700 mb-3 flex items-center gap-2">🎬 Veja a Dança em Ação!</h3>
+          <div class="relative pb-[56.25%] h-0 rounded-2xl overflow-hidden shadow-2xl border-4 border-white bg-black">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/-InjMEw46Rs?si=F2YA8tZDytTSL-Jx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>="absolute top-0 left-0 w-full h-full object-cover" src="videoplayback (2).mp4" controls preload="metadata"></video>
+          </div>
+          <p class="text-xs text-center font-bold text-gray-500 mt-3">
+            Assista a esta fantástica demonstração e tente imitar os passos aí na sua casa!
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Europa (Ballet) -->
+    <section id="europa" class="scroll-mt-24 p-6 md:p-10 rounded-3xl border-4 border-pink-300 bg-rose-50 shadow-xl relative overflow-hidden">
+      <div class="flex flex-wrap items-center justify-between gap-4 border-b-2 border-dashed border-gray-300 pb-6 mb-8">
+        <div class="flex items-center gap-4">
+          <div class="bg-white p-3 rounded-2xl shadow border-2 border-gray-100">
+            <svg class="w-16 h-16" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="32" r="30" fill="#FFE4E6" />
+              <path d="M24 44C24 48 28 50 30 50C32 50 34 46 34 40C34 34 24 38 24 44Z" fill="#F43F5E" stroke="#BE123C" strokeWidth="2" />
+              <path d="M40 44C40 48 36 50 34 50C32 50 30 46 30 40C30 34 40 38 40 44Z" fill="#F43F5E" stroke="#BE123C" strokeWidth="2" />
+              <path d="M26 32L34 44M38 32L30 44" stroke="#FB7185" strokeWidth="2" stroke-linecap="round" />
+            </svg>
+          </div>
+          <div>
+            <span class="text-xs md:text-sm font-black uppercase tracking-widest text-gray-500">Europa</span>
+            <h2 class="text-3xl md:text-4xl font-black text-gray-950">Ballet ✨</h2>
+          </div>
+        </div>
+        <div class="px-4 py-2 rounded-full text-sm font-black border-2 border-pink-300 bg-white text-rose-700 shadow-sm">
+          Origem: França / Itália 🇫🇷 🇮🇹
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        <div class="lg:col-span-7 flex flex-col justify-between space-y-6">
+          <div>
+            <h3 class="text-xl font-extrabold text-rose-700 mb-3">O que é esta dança maravilhosa?</h3>
+            <p class="text-gray-700 font-medium text-base md:text-lg leading-relaxed bg-white p-5 rounded-2xl shadow-sm border border-gray-100">
+              O Ballet é uma dança clássica super elegante e cheia de magia que se desenvolveu nas grandes cortes da Europa. Ela conta histórias inteiras sem usar uma única palavra, apenas através de movimentos leves, saltos altos, giros e muita expressão corporal.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-5 border-l-8 border-yellow-400 shadow-md">
+            <h4 class="text-lg font-black text-amber-950 flex items-center gap-2 mb-3">💡 Curiosidades Incríveis!</h4>
+            <ul class="space-y-2.5">
+              <li class="flex items-start gap-2.5 text-sm md:text-base font-semibold text-gray-700">
+                <span class="text-yellow-500 mt-0.5">⭐</span>
+                <span>Nasceu na Itália durante a época do Renascimento, mas se desenvolveu de verdade nas cortes do rei da França.</span>
+              </li>
+              <li class="flex items-start gap-2.5 text-sm md:text-base font-semibold text-gray-700">
+                <span class="text-yellow-500 mt-0.5">⭐</span>
+                <span>O Rei Luís XIV da França era tão apaixonado por ballet que ele mesmo dançava o papel de 'Rei Sol' em espetáculos!</span>
+              </li>
+              <li class="flex items-start gap-2.5 text-sm md:text-base font-semibold text-gray-700">
+                <span class="text-yellow-500 mt-0.5">⭐</span>
+                <span>As famosas sapatilhas de ponta fazem as bailarinas parecerem flutuar, mas exigem anos de treino para os pés ficarem fortes.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="bg-yellow-100 border-2 border-yellow-300 rounded-2xl p-4 text-xs md:text-sm font-black text-amber-950 flex items-center gap-3">
+            <span class="text-3xl animate-bounce">🤓</span>
+            <div>
+              <span class="text-yellow-800 uppercase text-[10px] tracking-wider block">Você sabia?</span>
+              Os saltos e giros dos bailarinos profissionais de Ballet exigem uma força muscular comparável à dos atletas de alta performance!
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 flex flex-col justify-center">
+          <h3 class="text-xl font-extrabold text-rose-700 mb-3 flex items-center gap-2">🎬 Veja a Dança em Ação!</h3>
+          <div class="relative pb-[56.25%] h-0 rounded-2xl overflow-hidden shadow-2xl border-4 border-white bg-black">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/zV1qLYukTH8?si=ob_wdsedmR9lEWiL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>="absolute top-0 left-0 w-full h-full object-cover" src="Dance of the Sugar Plum Fairy from The Nutcracker (The Royal Ballet).mp4" controls preload="metadata"></video>
+          </div>
+          <p class="text-xs text-center font-bold text-gray-500 mt-3">
+            Assista a esta fantástica demonstração e tente imitar os passos aí na sua casa!
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ásia (Dança do Leão) -->
+    <section id="asia" class="scroll-mt-24 p-6 md:p-10 rounded-3xl border-4 border-red-400 bg-red-50 shadow-xl relative overflow-hidden">
+      <div class="flex flex-wrap items-center justify-between gap-4 border-b-2 border-dashed border-gray-300 pb-6 mb-8">
+        <div class="flex items-center gap-4">
+          <div class="bg-white p-3 rounded-2xl shadow border-2 border-gray-100">
+            <svg class="w-16 h-16" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="32" r="30" fill="#FEE2E2" />
+              <rect x="20" y="24" width="24" height="24" rx="6" fill="#EF4444" />
+              <circle cx="26" cy="32" r="3" fill="#FBBF24" />
+              <circle cx="38" cy="32" r="3" fill="#FBBF24" />
+              <path d="M26 32H38" stroke="#1F2937" strokeWidth="2" />
+              <path d="M32 20V24" stroke="#FBBF24" strokeWidth="3" stroke-linecap="round" />
+              <path d="M28 40C28 42 36 42 36 40" fill="#FBBF24" />
+            </svg>
+          </div>
+          <div>
+            <span class="text-xs md:text-sm font-black uppercase tracking-widest text-gray-500">Ásia</span>
+            <h2 class="text-3xl md:text-4xl font-black text-gray-950">Dança do Leão ✨</h2>
+          </div>
+        </div>
+        <div class="px-4 py-2 rounded-full text-sm font-black border-2 border-red-400 bg-white text-red-700 shadow-sm">
+          Origem: China 🇨🇳
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        <div class="lg:col-span-7 flex flex-col justify-between space-y-6">
+          <div>
+            <h3 class="text-xl font-extrabold text-red-700 mb-3">O que é esta dança maravilhosa?</h3>
+            <p class="text-gray-700 font-medium text-base md:text-lg leading-relaxed bg-white p-5 rounded-2xl shadow-sm border border-gray-100">
+              A Dança do Leão é uma das tradições mais fantásticas da China! Nela, dois artistas entram dentro de uma fantasia gigante e superdecorada de leão mítico para pular, dançar e imitar os movimentos do animal ao ritmo de tambores ensurdecedores e pratos metálicos.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-5 border-l-8 border-yellow-400 shadow-md">
+            <h4 class="text-lg font-black text-amber-950 flex items-center gap-2 mb-3">💡 Curiosidades Incríveis!</h4>
+            <ul class="space-y-2.5">
+              <li class="flex items-start gap-2.5 text-sm md:text-base font-semibold text-gray-700">
+                <span class="text-yellow-500 mt-0.5">⭐</span>
+                <span>É realizada para espantar os maus espíritos e trazer sorte, felicidade, riqueza e prosperidade para todos.</span>
+              </li>
+              <li class="flex items-start gap-2.5 text-sm md:text-base font-semibold text-gray-700">
+                <span class="text-yellow-500 mt-0.5">⭐</span>
+                <span>É a atração principal do Ano Novo Chinês, de inaugurações de lojas e de grandes festivais comunitários.</span>
+              </li>
+              <li class="flex items-start gap-2.5 text-sm md:text-base font-semibold text-gray-700">
+                <span class="text-yellow-500 mt-0.5">⭐</span>
+                <span>Para fazer o leão subir em postes altos e fazer acrobacias incríveis, os dançarinos treinam artes marciais intensamente.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="bg-yellow-100 border-2 border-yellow-300 rounded-2xl p-4 text-xs md:text-sm font-black text-amber-950 flex items-center gap-3">
+            <span class="text-3xl animate-bounce">🤓</span>
+            <div>
+              <span class="text-yellow-800 uppercase text-[10px] tracking-wider block">Você sabia?</span>
+              Enquanto um dançarino controla a cabeça, abre a boca e pisca os olhos brilhantes do leão, o outro fica abaixado fazendo as patinhas de trás e o rabinho balançar!
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 flex flex-col justify-center">
+          <h3 class="text-xl font-extrabold text-red-700 mb-3 flex items-center gap-2">🎬 Veja a Dança em Ação!</h3>
+          <div class="relative pb-[56.25%] h-0 rounded-2xl overflow-hidden shadow-2xl border-4 border-white bg-black">
+           <iframe width="560" height="315" src="https://www.youtube.com/embed/xrZtB7Ur-OQ?si=ehlHYMHJk7HpCKmO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>="absolute top-0 left-0 w-full h-full object-cover" src="Poles and precision_ Chinese lion dancers perform above water.mp4" controls preload="metadata"></video>
+          </div>
+          <p class="text-xs text-center font-bold text-gray-500 mt-3">
+            Assista a esta fantástica demonstração e tente imitar os passos aí na sua casa!
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Oceania (Haka) -->
+    <section id="oceania" class="scroll-mt-24 p-6 md:p-10 rounded-3xl border-4 border-slate-500 bg-slate-100 shadow-xl relative overflow-hidden">
+      <div class="flex flex-wrap items-center justify-between gap-4 border-b-2 border-dashed border-gray-300 pb-6 mb-8">
+        <div class="flex items-center gap-4">
+          <div class="bg-white p-3 rounded-2xl shadow border-2 border-gray-100">
+            <svg class="w-16 h-16" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="32" r="30" fill="#F1F5F9" />
+              <path d="M20 22C24 22 28 26 32 32C36 26 40 22 44 22" stroke="#475569" strokeWidth="3" stroke-linecap="round" />
+              <path d="M20 42C24 42 28 38 32 32C36 38 40 42 44 42" stroke="#475569" strokeWidth="3" stroke-linecap="round" />
+              <circle cx="32" cy="32" r="4" fill="#334155" />
+            </svg>
+          </div>
+          <div>
+            <span class="text-xs md:text-sm font-black uppercase tracking-widest text-gray-500">Oceania</span>
+            <h2 class="text-3xl md:text-4xl font-black text-gray-950">Haka ✨</h2>
+          </div>
+        </div>
+        <div class="px-4 py-2 rounded-full text-sm font-black border-2 border-slate-500 bg-white text-slate-800 shadow-sm">
+          Origem: Nova Zelândia 🇳🇿
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        <div class="lg:col-span-7 flex flex-col justify-between space-y-6">
+          <div>
+            <h3 class="text-xl font-extrabold text-slate-800 mb-3">O que é esta dança maravilhosa?</h3>
+            <p class="text-gray-700 font-medium text-base md:text-lg leading-relaxed bg-white p-5 rounded-2xl shadow-sm border border-gray-100">
+              A Haka é uma dança ancestral muito marcante e cheia de respeito, vinda do povo Maori da Nova Zelândia. Ela combina cantos fortes, palmas no corpo, batidas de pé no chão de tremer a terra e expressões faciais intensas que mostram a coragem do coração.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-5 border-l-8 border-yellow-400 shadow-md">
+            <h4 class="text-lg font-black text-amber-950 flex items-center gap-2 mb-3">💡 Curiosidades Incríveis!</h4>
+            <ul class="space-y-2.5">
+              <li class="flex items-start gap-2.5 text-sm md:text-base font-semibold text-gray-700">
+                <span class="text-yellow-500 mt-0.5">⭐</span>
+                <span>Originalmente era usada por guerreiros antes de batalhas para demonstrar força e intimidar os adversários.</span>
+              </li>
+              <li class="flex items-start gap-2.5 text-sm md:text-base font-semibold text-gray-700">
+                <span class="text-yellow-500 mt-0.5">⭐</span>
+                <span>Também serve para dar boas-vindas calorosas a convidados de honra, celebrar casamentos, aniversários ou conquistas importantes.</span>
+              </li>
+              <li class="flex items-start gap-2.5 text-sm md:text-base font-semibold text-gray-700">
+                <span class="text-yellow-500 mt-0.5">⭐</span>
+                <span>O time nacional de Rugby da Nova Zelândia, chamado 'All Blacks', apresenta a Haka antes de cada partida para concentrar a energia.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="bg-yellow-100 border-2 border-yellow-300 rounded-2xl p-4 text-xs md:text-sm font-black text-amber-950 flex items-center gap-3">
+            <span class="text-3xl animate-bounce">🤓</span>
+            <div>
+              <span class="text-yellow-800 uppercase text-[10px] tracking-wider block">Você sabia?</span>
+              Durante a Haka, arregalar muito os olhos e colocar a língua para fora faz parte da tradição para demonstrar toda a sua determinação e força de espírito!
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 flex flex-col justify-center">
+          <h3 class="text-xl font-extrabold text-slate-800 mb-3 flex items-center gap-2">🎬 Veja a Dança em Ação!</h3>
+          <div class="relative pb-[56.25%] h-0 rounded-2xl overflow-hidden shadow-2xl border-4 border-white bg-black">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/zDucvQYlWj4?si=nOmYJpJhAGzJtDZ7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>="absolute top-0 left-0 w-full h-full object-cover" src="videoplayback (3).mp4" controls preload="metadata"></video>
+          </div>
+          <p class="text-xs text-center font-bold text-gray-500 mt-3">
+            Assista a esta fantástica demonstração e tente imitar os passos aí na sua casa!
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SEÇÃO DO JOGO / QUIZ INTERATIVO -->
+  <section id="quiz" class="scroll-mt-24 max-w-4xl mx-auto px-4 py-16">
+    <div class="bg-gradient-to-r from-purple-600 to-indigo-700 rounded-3xl p-8 text-white border-b-8 border-r-8 border-indigo-950 shadow-2xl relative overflow-hidden">
+      <!-- Efeitos de fundo -->
+      <div class="absolute -top-10 -right-10 w-40 h-40 bg-purple-400 opacity-20 rounded-full blur-2xl"></div>
+      <div class="absolute -bottom-10 -left-10 w-40 h-40 bg-indigo-400 opacity-20 rounded-full blur-2xl"></div>
+
+      <div class="text-center mb-8 relative z-10">
+        <span class="bg-indigo-900/50 text-indigo-200 font-extrabold text-xs uppercase tracking-widest px-4 py-2 rounded-full border border-indigo-500 shadow-sm inline-block mb-3">
+          🧠 Desafio Cultural
+        </span>
+        <h2 class="text-3xl md:text-5xl font-black tracking-tight mb-2">
+          Quem quer ser um Mestre Dançarino? 🏆
+        </h2>
+        <p class="text-sm md:text-base text-indigo-100 font-bold max-w-xl mx-auto">
+          Teste seus conhecimentos com o nosso quiz superdivertido e conquiste a Medalha de Ouro da Diversidade!
+        </p>
+      </div>
+
+      <!-- Container do Quiz Dinâmico via JS -->
+      <div id="quiz-container" class="bg-white text-gray-800 rounded-2xl p-6 md:p-8 border-b-4 border-purple-200 shadow-lg relative z-10">
+        <!-- O conteúdo será injetado dinamicamente pelo JavaScript abaixo -->
+      </div>
+    </div>
+  </section>
+
+  <!-- SECÇÃO EDUCATIVA: REFLEXÃO SOBRE A DIVERSIDADE -->
+  <section class="bg-amber-100 border-t-4 border-amber-300 py-12 px-4">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-2xl md:text-3xl font-black text-amber-900 mb-4">
+        Por que celebramos tantas diferenças? 🤔💛
+      </h2>
+      <p class="text-base md:text-lg text-gray-700 font-semibold leading-relaxed mb-6">
+        O nosso mundo é como um mosaico gigante e supercolorido! Cada país tem as suas próprias canções, roupas tradicionais, histórias mágicas e movimentos de dança. Respeitar e celebrar a cultura uns dos outros torna o nosso planeta um lugar muito mais feliz, unido e divertido!
+      </p>
+      <div class="flex justify-center gap-2 text-2xl">
+        <span>🤝</span>
+        <span>🌍</span>
+        <span>❤️</span>
+        <span>🌎</span>
+        <span>🤝</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ DO SITE -->
+  <footer class="bg-amber-950 text-amber-100 py-8 px-4 text-center">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2">
+        <span class="text-2xl">🌍</span>
+        <span class="font-extrabold text-sm tracking-tight">
+          Uma Viagem pelas Danças do Mundo — Site Educativo
+        </span>
+      </div>
+      <p class="text-xs font-semibold text-amber-300">
+        Criado com carinho para inspirar jovens exploradores e dançarinos. Todos unidos no mesmo ritmo de respeito!
+      </p>
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT: Controle de Estados Dinâmicos do Menu e do Quiz -->
+  <script>
+    // --- ESTADO DO MENU DE NAVEGAÇÃO ---
+    const sections = document.querySelectorAll('header, section');
+    const navLinks = document.querySelectorAll('.nav-btn');
+
+    window.addEventListener('scroll', () => {
+      let currentSectionId = 'inicio';
+
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop;
+        const sectionHeight = section.clientHeight;
+        if (pageYOffset >= (sectionTop - 150)) {
+          currentSectionId = section.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove('bg-yellow-400', 'text-yellow-950', 'shadow');
+        // Define as cores padrão baseadas em cada botão
+        if (link.id === 'nav-norteAmerica') link.className = 'nav-btn px-3 py-1.5 rounded-full text-xs md:text-sm font-bold text-indigo-800 hover:bg-indigo-100 transition-all';
+        if (link.id === 'nav-sulAmerica') link.className = 'nav-btn px-3 py-1.5 rounded-full text-xs md:text-sm font-bold text-red-800 hover:bg-red-100 transition-all';
+        if (link.id === 'nav-africa') link.className = 'nav-btn px-3 py-1.5 rounded-full text-xs md:text-sm font-bold text-emerald-800 hover:bg-emerald-100 transition-all';
+        if (link.id === 'nav-europa') link.className = 'nav-btn px-3 py-1.5 rounded-full text-xs md:text-sm font-bold text-rose-800 hover:bg-rose-100 transition-all';
+        if (link.id === 'nav-asia') link.className = 'nav-btn px-3 py-1.5 rounded-full text-xs md:text-sm font-bold text-red-800 hover:bg-red-100 transition-all';
+        if (link.id === 'nav-oceania') link.className = 'nav-btn px-3 py-1.5 rounded-full text-xs md:text-sm font-bold text-slate-800 hover:bg-slate-200 transition-all';
+        if (link.id === 'nav-inicio') link.className = 'nav-btn px-3 py-1.5 rounded-full text-xs md:text-sm font-bold text-amber-800 hover:bg-amber-100 transition-all';
+
+        if (link.getAttribute('href') === `#${currentSectionId}`) {
+          link.className = 'nav-btn px-3 py-1.5 rounded-full text-xs md:text-sm font-bold bg-yellow-400 text-yellow-950 shadow';
+        }
+      });
+    });
+
+    // --- SISTEMA DO QUIZ INTERATIVO ---
+    const quizQuestions = [
+      {
+        id: 1,
+        question: "Qual dança usa uma sombrinha colorida e passos de muita agilidade?",
+        options: ["Swing", "Frevo", "Haka", "Ballet"],
+        answer: "Frevo",
+        explanation: "Isso mesmo! O Frevo usa sombrinhas coloridas para ajudar os dançarinos a manterem o equilíbrio em passos super-rápidos!"
+      },
+      {
+        id: 2,
+        question: "De onde vem a Gumboot Dance, dança feita ao bater nas botas?",
+        options: ["Estados Unidos", "França", "África do Sul", "China"],
+        answer: "África do Sul",
+        explanation: "Excelente! Os mineradores sul-africanos criaram a dança para se comunicarem nas minas subterrâneas."
+      },
+      {
+        id: 3,
+        question: "O time de Rugby 'All Blacks' faz qual dança antes dos seus jogos?",
+        options: ["Haka", "Dança do Leão", "Swing", "Ballet"],
+        answer: "Haka",
+        explanation: "Perfeito! Eles fazem a Haka para demonstrar união, força e respeito antes de entrarem em campo."
+      },
+      {
+        id: 4,
+        question: "Quem era o rei da França que adorava participar de peças de Ballet?",
+        options: ["Dom Pedro II", "Rei Luís XIV", "Rei Arthur", "Rei Charles"],
+        answer: "Rei Luís XIV",
+        explanation: "Certo! O Rei Luís XIV amava tanto o ballet que era conhecido como o 'Rei Sol' por causa de seus papéis!"
+      },
+      {
+        id: 5,
+        question: "Quantos dançarinos ficam dentro da fantasia na Dança do Leão?",
+        options: ["Apenas 1", "Sempre 2", "Exatamente 5", "Uma família inteira"],
+        answer: "Sempre 2",
+        explanation: "Muito bem! Um cuida da cabeça e dos olhinhos, e o outro cuida das patinhas de trás e de balançar o rabinho!"
+      }
+    ];
+
+    let currentQuestionIndex = 0;
+    let score = 0;
+    let selectedOption = null;
+    let showExplanation = false;
+    let quizFinished = false;
+
+    const quizContainer = document.getElementById('quiz-container');
+
+    function renderQuiz() {
+      if (quizFinished) {
+        // Renderizar Tela de Parabéns
+        let congratsMessage = "Excelente participação! O que acha de rever as seções de dança e tentar o Quiz novamente para melhorar seu recorde? 🌟";
+        if (score === quizQuestions.length) {
+          congratsMessage = "Incrível! Você acertou em cheio todas as perguntas! Você é oficialmente um Mestre das Danças Tradicionais do Mundo! 👑";
+        } else if (score >= 3) {
+          congratsMessage = "Muito bem! Você prestou muita atenção à nossa viagem cultural e aprendeu muito! 🎉";
+        }
+
+        quizContainer.innerHTML = `
+          <div class="text-center">
+            <span class="text-7xl block mb-4 animate-bounce">🏆</span>
+            <h3 class="text-3xl font-black text-gray-900 mb-2">Aventura Concluída com Sucesso!</h3>
+            <p class="text-gray-600 font-semibold mb-6">Você explorou de forma fantástica os ritmos de todo o nosso planeta!</p>
+            
+            <div class="inline-block bg-purple-100 border-2 border-purple-300 rounded-2xl px-6 py-4 mb-6">
+              <span class="text-sm font-black uppercase tracking-wider text-purple-700 block">Sua Pontuação</span>
+              <span class="text-4xl font-black text-purple-900">${score} de ${quizQuestions.length} acertos!</span>
+            </div>
+
+            <p class="text-base font-bold text-gray-700 max-w-md mx-auto mb-8">${congratsMessage}</p>
+
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+              <button onclick="resetQuiz()" class="px-6 py-3 bg-purple-600 text-white font-extrabold rounded-xl hover:bg-purple-700 transition-colors shadow-md active:scale-95">
+                Jogar Novamente 🔄
+              </button>
+              <a href="#inicio" class="px-6 py-3 bg-amber-100 text-amber-800 font-extrabold rounded-xl hover:bg-amber-200 transition-colors text-center active:scale-95">
+                Voltar para o Topo 🏠
+              </a>
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      const q = quizQuestions[currentQuestionIndex];
+      const progressPercent = ((currentQuestionIndex + 1) / quizQuestions.length) * 100;
+
+      // Monta as opções em formato de botões
+      let optionsHtml = '';
+      q.options.forEach(option => {
+        let btnStyle = "border-gray-200 hover:border-purple-400 hover:bg-purple-50";
+        let feedbackIcon = "";
+
+        if (showExplanation) {
+          if (option === q.answer) {
+            btnStyle = "bg-green-100 border-green-500 text-green-800 pointer-events-none";
+            feedbackIcon = "<span class='text-green-600'>✔️</span>";
+          } else if (option === selectedOption) {
+            btnStyle = "bg-red-100 border-red-400 text-red-800 pointer-events-none";
+            feedbackIcon = "<span class='text-red-600'>❌</span>";
+          } else {
+            btnStyle = "opacity-55 pointer-events-none border-gray-100";
+          }
+        }
+
+        optionsHtml += `
+          <button 
+            onclick="handleAnswer('${option}')"
+            ${showExplanation ? 'disabled' : ''}
+            class="text-left p-4 rounded-xl border-2 font-bold text-sm md:text-base transition-all flex items-center justify-between ${btnStyle}"
+          >
+            <span>${option}</span>
+            ${feedbackIcon}
+          </button>
+        `;
+      });
+
+      quizContainer.innerHTML = `
+        <div class="flex justify-between items-center mb-6">
+          <span class="text-xs font-black text-purple-600 uppercase tracking-widest">
+            Pergunta ${currentQuestionIndex + 1} de ${quizQuestions.length}
+          </span>
+          <span class="px-3 py-1 bg-purple-100 text-purple-700 rounded-full text-xs font-extrabold">
+            Acertos: ${score}
+          </span>
+        </div>
+
+        <div class="w-full bg-gray-100 h-2.5 rounded-full mb-6 overflow-hidden">
+          <div class="bg-purple-600 h-2.5 rounded-full transition-all duration-300" style="width: ${progressPercent}%"></div>
+        </div>
+
+        <h3 class="text-xl md:text-2xl font-black text-gray-900 mb-6">${q.question}</h3>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+          ${optionsHtml}
+        </div>
+
+        ${showExplanation ? `
+          <div class="bg-amber-50 border-l-4 border-amber-500 p-4 rounded-xl mb-6">
+            <p class="text-sm font-bold text-amber-900">💡 ${q.explanation}</p>
+          </div>
+          <button 
+            onclick="nextQuestion()"
+            class="w-full py-4 bg-purple-600 text-white font-extrabold rounded-xl hover:bg-purple-700 transition-colors shadow-md flex items-center justify-center gap-2 text-base active:scale-95"
+          >
+            ${currentQuestionIndex + 1 === quizQuestions.length ? 'Ver Meu Resultado 🏅' : 'Próxima Pergunta 🚀'}
+          </button>
+        ` : ''}
+      `;
+    }
+
+    window.handleAnswer = function(option) {
+      if (showExplanation) return;
+      selectedOption = option;
+      showExplanation = true;
+      if (option === quizQuestions[currentQuestionIndex].answer) {
+        score++;
+      }
+      renderQuiz();
+    };
+
+    window.nextQuestion = function() {
+      selectedOption = null;
+      showExplanation = false;
+      if (currentQuestionIndex + 1 < quizQuestions.length) {
+        currentQuestionIndex++;
+      } else {
+        quizFinished = true;
+      }
+      renderQuiz();
+    };
+
+    window.resetQuiz = function() {
+      currentQuestionIndex = 0;
+      score = 0;
+      selectedOption = null;
+      showExplanation = false;
+      quizFinished = false;
+      renderQuiz();
+    };
+
+    // Inicializa o quiz na página
+    renderQuiz();
+  </script>
+</body>
+</html>
